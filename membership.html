@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Membership Plans | Apex Iron Gym — Greater Noida</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" aria-label="Apex Iron Gym Home">
+        <img src="assets/logo.svg" alt="Apex Iron Gym Greater Noida Logo" style="height: 44px;" />
+      </a>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="">Home</a></li>
+<li><a href="programs.html" class="">Programs & Schedule</a></li>
+<li><a href="trainers.html" class="">Trainers & Facility</a></li>
+<li><a href="membership.html" class="active">Membership</a></li>
+<li><a href="contact.html" class="">Contact & Free Trial</a></li>
+        <li><a href="contact.html" class="btn btn-volt" style="padding: 9px 16px; color: #090A0F;">3-Day Free Pass</a></li>
+      </ul>
+    </div>
+  </header>
+
+  
+  <section class="hero" style="padding: 48px 0;">
+    <div class="container">
+      <span class="badge">Transparent Pricing &bull; Zero Hidden Fees</span>
+      <h1>Membership <span>Plans &amp; Tiers</span></h1>
+      <p class="lead">Flexible billing cycles plus an instant 15% Greater Noida University Student ID discount for Sharda, Galgotias, GL Bajaj, Bennett &amp; NIET students.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 32px;">
+        <div class="filter-bar" style="margin-bottom: 0;">
+          <button class="pill active" data-billing="monthly">Monthly</button>
+          <button class="pill" data-billing="quarterly">Quarterly (Save 12%)</button>
+          <button class="pill" data-billing="annual">Annual (Save 25%)</button>
+        </div>
+        <label style="display: flex; align-items: center; gap: 10px; background: var(--surface); border: 1px solid var(--amber); padding: 10px 16px; border-radius: 999px; cursor: pointer; font-weight: 700; font-size: 0.88rem;">
+          <input type="checkbox" id="studentDiscountToggle" style="width: auto;" />
+          Apply 15% Greater Noida Student ID Discount
+        </label>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <span class="card-tag">Tier 01</span>
+          <h3>Iron Base</h3>
+          <div class="price" data-base-price="2499">₹2,499 <small>/ mo</small></div>
+          <p style="color: var(--muted); font-size: 0.9rem;">Full open-gym access to all strength, free-weight, and cardio zones.</p>
+          <ul class="check-list">
+            <li>Unlimited Floor Access (5 AM – 11 PM)</li>
+            <li>Eleiko Racks &amp; 40m Sprint Turf</li>
+            <li>1 InBody Body-Composition Scan / mo</li>
+            <li>Complimentary Basement Parking</li>
+          </ul>
+          <button class="btn btn-outline" style="width: 100%;" onclick="openModal('Join Iron Base Tier', 'Instant Membership Lock-In')">Select Iron Base</button>
+        </div>
+
+        <div class="card featured">
+          <span class="card-tag">Most Popular &bull; Tier 02</span>
+          <h3>Apex Pro Performance</h3>
+          <div class="price" data-base-price="3999">₹3,999 <small>/ mo</small></div>
+          <p style="color: var(--muted); font-size: 0.9rem;">Unlimited coach-led group classes plus weekly recovery suite access.</p>
+          <ul class="check-list">
+            <li>Everything in Iron Base</li>
+            <li>Unlimited HYROX, Powerlifting &amp; MetCon Classes</li>
+            <li>4 Infrared Sauna &amp; Ice Bath Sessions / mo</li>
+            <li>Custom Indian Macro &amp; Diet Blueprint</li>
+          </ul>
+          <button class="btn btn-volt" style="width: 100%;" onclick="openModal('Join Apex Pro Performance', 'Most Popular Tier • Priority Enrollment')">Select Apex Pro</button>
+        </div>
+
+        <div class="card">
+          <span class="card-tag">Tier 03</span>
+          <h3>Elite 1-on-1 Coaching</h3>
+          <div class="price" data-base-price="7499">₹7,499 <small>/ mo</small></div>
+          <p style="color: var(--muted); font-size: 0.9rem;">Dedicated personal trainer, unlimited contrast therapy, and private locker.</p>
+          <ul class="check-list">
+            <li>Everything in Apex Pro</li>
+            <li>12 Personal Training Sessions / mo</li>
+            <li>Unlimited Sauna, Cold Plunge &amp; Normatec</li>
+            <li>Dedicated Gear Locker &amp; Laundry Service</li>
+          </ul>
+          <button class="btn btn-amber" style="width: 100%;" onclick="openModal('Join Elite 1-on-1 Coaching', 'Includes 12 Personal Training Sessions')">Select Elite Coaching</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="assets/logo.svg" alt="Apex Iron Logo" style="height: 40px; margin-bottom: 14px;" />
+          <p>Greater Noida's premier 18,000 sq.ft strength, conditioning, and sports recovery performance club.</p>
+        </div>
+        <div>
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="programs.html">Programs &amp; Timetable</a></li>
+            <li><a href="trainers.html">Coaches &amp; Facility Zones</a></li>
+            <li><a href="membership.html">Membership Plans</a></li>
+            <li><a href="contact.html">Book Free Trial</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Club Hours</h4>
+          <ul>
+            <li>Mon – Sat: 5:00 AM – 11:00 PM</li>
+            <li>Sunday: 6:00 AM – 9:00 PM</li>
+            <li>Ladies-Only Hour: 11:00 AM – 12:30 PM</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Knowledge Park III</h4>
+          <ul>
+            <li>Plot 14, Near Knowledge Park II Metro</li>
+            <li>Greater Noida, UP 201310</li>
+            <li>Phone: +91 98110 44290</li>
+            <li>Email: train@apexirongn.in</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Apex Iron Performance Club Pvt. Ltd. All rights reserved.</span>
+        <span>4 mins from Pari Chowk &bull; Dedicated Basement Parking</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Universal Booking Modal -->
+  <div class="modal-backdrop" id="actionModal">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal()" aria-label="Close">&times;</button>
+      <span class="card-tag">Instant Reservation</span>
+      <h3 id="modalTitle">Book Your Slot</h3>
+      <p id="modalSubtitle" style="color: var(--muted); font-size: 0.9rem; margin-bottom: 16px;"></p>
+      <form onsubmit="submitModalForm(event)">
+        <div class="form-group">
+          <label>Full Name</label>
+          <input type="text" id="modalUserName" placeholder="e.g. Aarav Sharma" required />
+        </div>
+        <div class="form-group">
+          <label>WhatsApp / Mobile Number (+91)</label>
+          <input type="tel" id="modalUserPhone" pattern="[0-9]{10}" placeholder="9876543210" required />
+        </div>
+        <button type="submit" class="btn btn-volt" style="width: 100%;">Confirm Instant Booking</button>
+      </form>
+      <div id="modalStatus"></div>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trainers & Facility | Apex Iron Gym — Greater Noida</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" aria-label="Apex Iron Gym Home">
+        <img src="assets/logo.svg" alt="Apex Iron Gym Greater Noida Logo" style="height: 44px;" />
+      </a>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="">Home</a></li>
+<li><a href="programs.html" class="">Programs & Schedule</a></li>
+<li><a href="trainers.html" class="active">Trainers & Facility</a></li>
+<li><a href="membership.html" class="">Membership</a></li>
+<li><a href="contact.html" class="">Contact & Free Trial</a></li>
+        <li><a href="contact.html" class="btn btn-volt" style="padding: 9px 16px; color: #090A0F;">3-Day Free Pass</a></li>
+      </ul>
+    </div>
+  </header>
+
+  
+  <section class="hero" style="padding: 48px 0;">
+    <div class="container">
+      <span class="badge">Certified Coaching &amp; 18,000 Sq.Ft Club</span>
+      <h1>Coaches &amp; <span>Facility Explorer</span></h1>
+      <p class="lead">Train alongside NSCA-certified strength specialists and explore our four dedicated performance zones.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="card-tag">Interactive Facility Tour</span>
+        <h2>Explore Our 4 Performance Zones</h2>
+        <p>Select a zone below to inspect equipment specifications and floor schematics.</p>
+      </div>
+      <div class="filter-bar">
+        <button class="pill active" data-zone="strength">01. Eleiko Power Pit</button>
+        <button class="pill" data-zone="turf">02. 40m Sprint Turf</button>
+        <button class="pill" data-zone="cardio">03. MetCon Arena</button>
+        <button class="pill" data-zone="recovery">04. Sauna &amp; Ice Bath</button>
+      </div>
+      <div class="card grid-2" style="align-items: center;">
+        <div>
+          <img id="zoneImg" src="assets/zone-strength.svg" alt="Facility Zone Schematic" style="border-radius: 12px; border: 1px solid var(--border);" />
+        </div>
+        <div>
+          <span class="card-tag" id="zoneSpecs">Area: 6,500 sq.ft • Shock-absorbing 40mm vulcanized rubber flooring</span>
+          <h3 id="zoneTitle" style="font-size: 1.5rem;">Zone 01: Eleiko Powerlifting &amp; Free-Weight Pit</h3>
+          <p id="zoneDesc" style="color: var(--muted); margin: 12px 0 22px;">8 Olympic lifting platforms, calibrated Eleiko &amp; Rogue competition plates up to 220 kg, competition combo racks, and custom dumbbells up to 60 kg.</p>
+          <a href="contact.html" class="btn btn-volt">Book Guided Facility Walkthrough</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="card-tag">Performance Coaching Roster</span>
+        <h2>Meet Your Coaches</h2>
+      </div>
+      <div class="grid-4">
+        <div class="card">
+          <img src="assets/trainer-1.svg" alt="Coach Vikram Singh" style="margin-bottom: 14px;" />
+          <span class="card-tag">Head Strength Coach</span>
+          <h3>Vikram Singh</h3>
+          <p style="color: var(--muted); font-size: 0.88rem; margin-bottom: 14px;">NSCA-CSCS • National Powerlifting Medalist • 9+ yrs coaching barbell athletes.</p>
+          <button class="btn btn-outline" style="width: 100%;" onclick="openModal('1-on-1 Assessment: Vikram Singh', 'Strength & Barbell Biomechanics')">Book 1-on-1</button>
+        </div>
+        <div class="card">
+          <img src="assets/trainer-2.svg" alt="Coach Ananya Rathore" style="margin-bottom: 14px;" />
+          <span class="card-tag">HYROX &amp; Endurance Lead</span>
+          <h3>Ananya Rathore</h3>
+          <p style="color: var(--muted); font-size: 0.88rem; margin-bottom: 14px;">ACE Certified • Sub-68 min HYROX Finisher • Metabolic conditioning &amp; fat-loss specialist.</p>
+          <button class="btn btn-outline" style="width: 100%;" onclick="openModal('1-on-1 Assessment: Ananya Rathore', 'HYROX & Metabolic Conditioning')">Book 1-on-1</button>
+        </div>
+        <div class="card">
+          <img src="assets/trainer-3.svg" alt="Coach Kavya Menon" style="margin-bottom: 14px;" />
+          <span class="card-tag">Sports Nutrition &amp; Rehab</span>
+          <h3>Kavya Menon</h3>
+          <p style="color: var(--muted); font-size: 0.88rem; margin-bottom: 14px;">M.Sc. Sports Nutrition • Pre/Post-natal strength &amp; joint rehabilitation specialist.</p>
+          <button class="btn btn-outline" style="width: 100%;" onclick="openModal('1-on-1 Consultation: Kavya Menon', 'Indian Macro Nutrition & Injury Rehab')">Book 1-on-1</button>
+        </div>
+        <div class="card">
+          <img src="assets/trainer-4.svg" alt="Coach Devansh Nair" style="margin-bottom: 14px;" />
+          <span class="card-tag">Combat &amp; Athleticism</span>
+          <h3>Devansh Nair</h3>
+          <p style="color: var(--muted); font-size: 0.88rem; margin-bottom: 14px;">Pro Muay Thai Fighter • Explosive speed, agility, and combat conditioning coach.</p>
+          <button class="btn btn-outline" style="width: 100%;" onclick="openModal('1-on-1 Session: Devansh Nair', 'Combat Striking & Athletic Speed')">Book 1-on-1</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="assets/logo.svg" alt="Apex Iron Logo" style="height: 40px; margin-bottom: 14px;" />
+          <p>Greater Noida's premier 18,000 sq.ft strength, conditioning, and sports recovery performance club.</p>
+        </div>
+        <div>
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="programs.html">Programs &amp; Timetable</a></li>
+            <li><a href="trainers.html">Coaches &amp; Facility Zones</a></li>
+            <li><a href="membership.html">Membership Plans</a></li>
+            <li><a href="contact.html">Book Free Trial</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Club Hours</h4>
+          <ul>
+            <li>Mon – Sat: 5:00 AM – 11:00 PM</li>
+            <li>Sunday: 6:00 AM – 9:00 PM</li>
+            <li>Ladies-Only Hour: 11:00 AM – 12:30 PM</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Knowledge Park III</h4>
+          <ul>
+            <li>Plot 14, Near Knowledge Park II Metro</li>
+            <li>Greater Noida, UP 201310</li>
+            <li>Phone: +91 98110 44290</li>
+            <li>Email: train@apexirongn.in</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Apex Iron Performance Club Pvt. Ltd. All rights reserved.</span>
+        <span>4 mins from Pari Chowk &bull; Dedicated Basement Parking</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Universal Booking Modal -->
+  <div class="modal-backdrop" id="actionModal">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal()" aria-label="Close">&times;</button>
+      <span class="card-tag">Instant Reservation</span>
+      <h3 id="modalTitle">Book Your Slot</h3>
+      <p id="modalSubtitle" style="color: var(--muted); font-size: 0.9rem; margin-bottom: 16px;"></p>
+      <form onsubmit="submitModalForm(event)">
+        <div class="form-group">
+          <label>Full Name</label>
+          <input type="text" id="modalUserName" placeholder="e.g. Aarav Sharma" required />
+        </div>
+        <div class="form-group">
+          <label>WhatsApp / Mobile Number (+91)</label>
+          <input type="tel" id="modalUserPhone" pattern="[0-9]{10}" placeholder="9876543210" required />
+        </div>
+        <button type="submit" class="btn btn-volt" style="width: 100%;">Confirm Instant Booking</button>
+      </form>
+      <div id="modalStatus"></div>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

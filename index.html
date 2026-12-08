@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home | Apex Iron Gym — Greater Noida</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" aria-label="Apex Iron Gym Home">
+        <img src="assets/logo.svg" alt="Apex Iron Gym Greater Noida Logo" style="height: 44px;" />
+      </a>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Home</a></li>
+<li><a href="programs.html" class="">Programs & Schedule</a></li>
+<li><a href="trainers.html" class="">Trainers & Facility</a></li>
+<li><a href="membership.html" class="">Membership</a></li>
+<li><a href="contact.html" class="">Contact & Free Trial</a></li>
+        <li><a href="contact.html" class="btn btn-volt" style="padding: 9px 16px; color: #090A0F;">3-Day Free Pass</a></li>
+      </ul>
+    </div>
+  </header>
+
+  
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">Knowledge Park III &bull; Greater Noida</span>
+        <h1>Forge Raw Strength At <span>Apex Iron</span></h1>
+        <p class="lead">18,000 sq.ft of competition-grade Eleiko racks, 40m indoor sprint turf, metabolic conditioning arenas, and contrast recovery suites—4 minutes from Pari Chowk.</p>
+        <div class="hero-actions">
+          <a href="contact.html" class="btn btn-volt">Claim 3-Day Free VIP Pass</a>
+          <a href="membership.html" class="btn btn-outline">Explore Plans &amp; Student Offers</a>
+        </div>
+      </div>
+      <div>
+        <img src="assets/hero-barbell.svg" alt="Apex Iron Calibrated Barbell Telemetry" />
+      </div>
+    </div>
+  </section>
+
+  <div class="ticker">
+    <div class="ticker-track">
+      &nbsp;&bull; 18,000 SQ.FT PERFORMANCE FLOOR &bull; ELEIKO &amp; ROGUE CALIBRATED PLATES &bull; 15% OFF FOR SHARDA, GALGOTIAS, GL BAJAJ &amp; BENNETT STUDENTS &bull; INFRARED SAUNA &amp; 6°C ICE BATH &bull; OPEN 5:00 AM – 11:00 PM &bull; 18,000 SQ.FT PERFORMANCE FLOOR &bull; ELEIKO &amp; ROGUE CALIBRATED PLATES &bull; 15% OFF FOR SHARDA, GALGOTIAS, GL BAJAJ &amp; BENNETT STUDENTS &bull; INFRARED SAUNA &amp; 6°C ICE BATH &bull; OPEN 5:00 AM – 11:00 PM
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="card-tag">Why Greater Noida Trains Here</span>
+        <h2>Built For Serious Progress</h2>
+        <p>No overcrowded cardio rows or broken cables—just precision equipment, certified strength coaches, and zero-wait lifting bays.</p>
+      </div>
+      <div class="grid-4">
+        <div class="card">
+          <span class="card-tag">01 / Iron</span>
+          <h3>8 Olympic Lifting Bays</h3>
+          <p style="color: var(--muted); font-size: 0.92rem;">Competition combo racks, deadlift platforms, and calibrated steel plates up to 220 kg per station.</p>
+        </div>
+        <div class="card">
+          <span class="card-tag">02 / Turf</span>
+          <h3>40m Sprint &amp; Sled Track</h3>
+          <p style="color: var(--muted); font-size: 0.92rem;">Dedicated HYROX &amp; athletic turf with Prowler sleds, yoke frames, and laser timing gates.</p>
+        </div>
+        <div class="card">
+          <span class="card-tag">03 / Recovery</span>
+          <h3>Sauna &amp; Cold Plunge</h3>
+          <p style="color: var(--muted); font-size: 0.92rem;">Full-spectrum cedar infrared sauna and 6°C cold plunge tub for rapid post-session recovery.</p>
+        </div>
+        <div class="card">
+          <span class="card-tag">04 / Air &amp; Parking</span>
+          <h3>HEPA Air &amp; Basement Parking</h3>
+          <p style="color: var(--muted); font-size: 0.92rem;">Hospital-grade AQI filtration maintaining indoor AQI under 25 year-round plus 60+ parking slots.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container grid-2" style="align-items: start;">
+      <div>
+        <span class="card-tag">Interactive Performance Tool</span>
+        <h2>Indian BMI &amp; Macro Calculator</h2>
+        <p style="color: var(--muted); margin-bottom: 20px;">Calibrated using Asian-Indian WHO/ICMR BMI cutoffs to give you realistic daily calorie and protein targets.</p>
+        <form id="fitnessCalcForm" class="card">
+          <div class="grid-2">
+            <div class="form-group">
+              <label>Weight (kg)</label>
+              <input type="number" id="calcWeight" placeholder="74" min="30" max="220" required />
+            </div>
+            <div class="form-group">
+              <label>Height (cm)</label>
+              <input type="number" id="calcHeight" placeholder="175" min="120" max="230" required />
+            </div>
+          </div>
+          <div class="grid-2">
+            <div class="form-group">
+              <label>Age (Years)</label>
+              <input type="number" id="calcAge" placeholder="26" min="14" max="80" required />
+            </div>
+            <div class="form-group">
+              <label>Primary Goal</label>
+              <select id="calcGoal">
+                <option value="recomp">Body Recomposition</option>
+                <option value="fatloss">Fat Loss &amp; Conditioning</option>
+                <option value="hypertrophy">Muscle Hypertrophy &amp; Strength</option>
+              </select>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-volt" style="width: 100%;">Calculate My Targets</button>
+        </form>
+        <div id="calcResult"></div>
+      </div>
+
+      <div>
+        <span class="card-tag">Greater Noida Member Results</span>
+        <h2>Verified Transformations</h2>
+        <p style="color: var(--muted); margin-bottom: 20px;">Real members from Alpha I, Jaypee Greens, and Knowledge Park III.</p>
+        <div class="card" style="margin-bottom: 16px;">
+          <span class="card-tag">16 Weeks &bull; Alpha II Resident</span>
+          <h3>Rohan Malhotra (-14.5 kg Fat, +40 kg Deadlift)</h3>
+          <p style="color: var(--muted); font-size: 0.92rem;">"Switched from a generic commercial gym near Pari Chowk. Having structured progressive overload and indoor clean air changed my consistency completely."</p>
+        </div>
+        <div class="card">
+          <span class="card-tag">12 Weeks &bull; Sharda University Student</span>
+          <h3>Ananya Verma (HYROX Finisher &bull; 18% Body Fat)</h3>
+          <p style="color: var(--muted); font-size: 0.92rem;">"The 40m sled turf and 6 AM MetCon batch prepped me for my first HYROX race in Delhi NCR—and the student discount made it super affordable."</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="assets/logo.svg" alt="Apex Iron Logo" style="height: 40px; margin-bottom: 14px;" />
+          <p>Greater Noida's premier 18,000 sq.ft strength, conditioning, and sports recovery performance club.</p>
+        </div>
+        <div>
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="programs.html">Programs &amp; Timetable</a></li>
+            <li><a href="trainers.html">Coaches &amp; Facility Zones</a></li>
+            <li><a href="membership.html">Membership Plans</a></li>
+            <li><a href="contact.html">Book Free Trial</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Club Hours</h4>
+          <ul>
+            <li>Mon – Sat: 5:00 AM – 11:00 PM</li>
+            <li>Sunday: 6:00 AM – 9:00 PM</li>
+            <li>Ladies-Only Hour: 11:00 AM – 12:30 PM</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Knowledge Park III</h4>
+          <ul>
+            <li>Plot 14, Near Knowledge Park II Metro</li>
+            <li>Greater Noida, UP 201310</li>
+            <li>Phone: +91 98110 44290</li>
+            <li>Email: train@apexirongn.in</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Apex Iron Performance Club Pvt. Ltd. All rights reserved.</span>
+        <span>4 mins from Pari Chowk &bull; Dedicated Basement Parking</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Universal Booking Modal -->
+  <div class="modal-backdrop" id="actionModal">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal()" aria-label="Close">&times;</button>
+      <span class="card-tag">Instant Reservation</span>
+      <h3 id="modalTitle">Book Your Slot</h3>
+      <p id="modalSubtitle" style="color: var(--muted); font-size: 0.9rem; margin-bottom: 16px;"></p>
+      <form onsubmit="submitModalForm(event)">
+        <div class="form-group">
+          <label>Full Name</label>
+          <input type="text" id="modalUserName" placeholder="e.g. Aarav Sharma" required />
+        </div>
+        <div class="form-group">
+          <label>WhatsApp / Mobile Number (+91)</label>
+          <input type="tel" id="modalUserPhone" pattern="[0-9]{10}" placeholder="9876543210" required />
+        </div>
+        <button type="submit" class="btn btn-volt" style="width: 100%;">Confirm Instant Booking</button>
+      </form>
+      <div id="modalStatus"></div>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

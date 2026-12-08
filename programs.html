@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Programs & Schedule | Apex Iron Gym — Greater Noida</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" aria-label="Apex Iron Gym Home">
+        <img src="assets/logo.svg" alt="Apex Iron Gym Greater Noida Logo" style="height: 44px;" />
+      </a>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="">Home</a></li>
+<li><a href="programs.html" class="active">Programs & Schedule</a></li>
+<li><a href="trainers.html" class="">Trainers & Facility</a></li>
+<li><a href="membership.html" class="">Membership</a></li>
+<li><a href="contact.html" class="">Contact & Free Trial</a></li>
+        <li><a href="contact.html" class="btn btn-volt" style="padding: 9px 16px; color: #090A0F;">3-Day Free Pass</a></li>
+      </ul>
+    </div>
+  </header>
+
+  
+  <section class="hero" style="padding: 48px 0;">
+    <div class="container">
+      <span class="badge">Structured Training Disciplines</span>
+      <h1>Programs &amp; <span>Weekly Schedule</span></h1>
+      <p class="lead">Filter by training discipline and reserve your spot in high-energy coach-led batches across the week.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="filter-bar">
+        <button class="pill active" data-group="prog" data-filter="all">All Disciplines</button>
+        <button class="pill" data-group="prog" data-filter="strength">Strength &amp; Power</button>
+        <button class="pill" data-group="prog" data-filter="metcon">HYROX &amp; MetCon</button>
+        <button class="pill" data-group="prog" data-filter="combat">Combat &amp; Mobility</button>
+      </div>
+
+      <div class="grid-3">
+        <div class="card" data-item-group="prog" data-category="strength">
+          <span class="card-tag">Strength &amp; Power</span>
+          <h3>Barbell Powerlifting Club</h3>
+          <p style="color: var(--muted); font-size: 0.92rem; margin-bottom: 16px;">Periodized squat, bench press, and deadlift cycles with velocity tracking and competition peaking.</p>
+          <button class="btn btn-outline" onclick="openModal('Barbell Powerlifting Club', 'Mon/Wed/Fri • 6:30 AM & 6:30 PM')">Reserve Spot</button>
+        </div>
+        <div class="card" data-item-group="prog" data-category="strength">
+          <span class="card-tag">Strength &amp; Power</span>
+          <h3>12-Week Hypertrophy Lab</h3>
+          <p style="color: var(--muted); font-size: 0.92rem; margin-bottom: 16px;">Scientific mechanical-tension programming using prime plate-loaded machines and free weights.</p>
+          <button class="btn btn-outline" onclick="openModal('12-Week Hypertrophy Lab', 'Tue/Thu/Sat • 7:30 AM & 7:30 PM')">Reserve Spot</button>
+        </div>
+        <div class="card" data-item-group="prog" data-category="metcon">
+          <span class="card-tag">HYROX &amp; MetCon</span>
+          <h3>HYROX Engine &amp; Sled Lab</h3>
+          <p style="color: var(--muted); font-size: 0.92rem; margin-bottom: 16px;">8x1000m running intervals paired with SkiErg, sled push/pull, wall balls, and farmers carries.</p>
+          <button class="btn btn-outline" onclick="openModal('HYROX Engine & Sled Lab', 'Mon/Wed/Sat • 7:00 AM & 6:00 PM')">Reserve Spot</button>
+        </div>
+        <div class="card" data-item-group="prog" data-category="metcon">
+          <span class="card-tag">HYROX &amp; MetCon</span>
+          <h3>Apex Sweat 45 (HIIT)</h3>
+          <p style="color: var(--muted); font-size: 0.92rem; margin-bottom: 16px;">Heart-rate monitored metabolic conditioning engineered for maximum EPOC calorie burn in 45 minutes.</p>
+          <button class="btn btn-outline" onclick="openModal('Apex Sweat 45', 'Daily • 8:00 AM & 7:00 PM')">Reserve Spot</button>
+        </div>
+        <div class="card" data-item-group="prog" data-category="combat">
+          <span class="card-tag">Combat &amp; Mobility</span>
+          <h3>Muay Thai &amp; Heavy Bag</h3>
+          <p style="color: var(--muted); font-size: 0.92rem; margin-bottom: 16px;">Technical striking combinations, pad work, core conditioning, and agility drills.</p>
+          <button class="btn btn-outline" onclick="openModal('Muay Thai & Heavy Bag', 'Tue/Thu/Sat • 5:30 PM')">Reserve Spot</button>
+        </div>
+        <div class="card" data-item-group="prog" data-category="combat">
+          <span class="card-tag">Combat &amp; Mobility</span>
+          <h3>Athletic Mobility &amp; Spine Care</h3>
+          <p style="color: var(--muted); font-size: 0.92rem; margin-bottom: 16px;">FRC-inspired joint capsule work and deep fascial decompression for desk professionals &amp; lifters.</p>
+          <button class="btn btn-outline" onclick="openModal('Athletic Mobility & Spine Care', 'Wed & Sun • 9:30 AM')">Reserve Spot</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="card-tag">Live Batch Timetable</span>
+        <h2>Weekly Class Schedule</h2>
+        <p>Click "Book" on any session to lock in your spot (max 14 athletes per batch).</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Time Slot</th>
+              <th>Mon / Wed / Fri</th>
+              <th>Tue / Thu / Sat</th>
+              <th>Coach</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>06:30 AM</strong></td>
+              <td>Barbell Powerlifting Club</td>
+              <td>HYROX Engine &amp; Sled Lab</td>
+              <td>Vikram Singh (CSCS)</td>
+              <td><button class="btn btn-volt" style="padding: 6px 12px; font-size: 0.78rem;" onclick="openModal('06:30 AM Morning Batch', 'Knowledge Park III Main Floor')">Book</button></td>
+            </tr>
+            <tr>
+              <td><strong>08:00 AM</strong></td>
+              <td>Apex Sweat 45 (MetCon)</td>
+              <td>12-Week Hypertrophy Lab</td>
+              <td>Ananya Rathore</td>
+              <td><button class="btn btn-volt" style="padding: 6px 12px; font-size: 0.78rem;" onclick="openModal('08:00 AM Batch', 'Concept2 & Turf Arena')">Book</button></td>
+            </tr>
+            <tr>
+              <td><strong>11:00 AM</strong></td>
+              <td>Ladies-Only Strength &amp; Core</td>
+              <td>Ladies-Only Conditioning</td>
+              <td>Kavya Menon</td>
+              <td><button class="btn btn-volt" style="padding: 6px 12px; font-size: 0.78rem;" onclick="openModal('11:00 AM Ladies-Only Batch', 'Private Floor Access')">Book</button></td>
+            </tr>
+            <tr>
+              <td><strong>06:00 PM</strong></td>
+              <td>HYROX Engine &amp; Sled Lab</td>
+              <td>Muay Thai &amp; Heavy Bag</td>
+              <td>Devansh Nair</td>
+              <td><button class="btn btn-volt" style="padding: 6px 12px; font-size: 0.78rem;" onclick="openModal('06:00 PM Evening Batch', 'Turf & Combat Zone')">Book</button></td>
+            </tr>
+            <tr>
+              <td><strong>07:30 PM</strong></td>
+              <td>Barbell Powerlifting Club</td>
+              <td>12-Week Hypertrophy Lab</td>
+              <td>Vikram Singh (CSCS)</td>
+              <td><button class="btn btn-volt" style="padding: 6px 12px; font-size: 0.78rem;" onclick="openModal('07:30 PM Prime Batch', 'Eleiko Lifting Pit')">Book</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="assets/logo.svg" alt="Apex Iron Logo" style="height: 40px; margin-bottom: 14px;" />
+          <p>Greater Noida's premier 18,000 sq.ft strength, conditioning, and sports recovery performance club.</p>
+        </div>
+        <div>
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="programs.html">Programs &amp; Timetable</a></li>
+            <li><a href="trainers.html">Coaches &amp; Facility Zones</a></li>
+            <li><a href="membership.html">Membership Plans</a></li>
+            <li><a href="contact.html">Book Free Trial</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Club Hours</h4>
+          <ul>
+            <li>Mon – Sat: 5:00 AM – 11:00 PM</li>
+            <li>Sunday: 6:00 AM – 9:00 PM</li>
+            <li>Ladies-Only Hour: 11:00 AM – 12:30 PM</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Knowledge Park III</h4>
+          <ul>
+            <li>Plot 14, Near Knowledge Park II Metro</li>
+            <li>Greater Noida, UP 201310</li>
+            <li>Phone: +91 98110 44290</li>
+            <li>Email: train@apexirongn.in</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Apex Iron Performance Club Pvt. Ltd. All rights reserved.</span>
+        <span>4 mins from Pari Chowk &bull; Dedicated Basement Parking</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Universal Booking Modal -->
+  <div class="modal-backdrop" id="actionModal">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal()" aria-label="Close">&times;</button>
+      <span class="card-tag">Instant Reservation</span>
+      <h3 id="modalTitle">Book Your Slot</h3>
+      <p id="modalSubtitle" style="color: var(--muted); font-size: 0.9rem; margin-bottom: 16px;"></p>
+      <form onsubmit="submitModalForm(event)">
+        <div class="form-group">
+          <label>Full Name</label>
+          <input type="text" id="modalUserName" placeholder="e.g. Aarav Sharma" required />
+        </div>
+        <div class="form-group">
+          <label>WhatsApp / Mobile Number (+91)</label>
+          <input type="tel" id="modalUserPhone" pattern="[0-9]{10}" placeholder="9876543210" required />
+        </div>
+        <button type="submit" class="btn btn-volt" style="width: 100%;">Confirm Instant Booking</button>
+      </form>
+      <div id="modalStatus"></div>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
